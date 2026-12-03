@@ -1,4 +1,4 @@
-# Data Structures & Algorithms
+# Data Structures & Algorithms Practice
 
 This repository documents my continuous journey of strengthening my programming fundamentals and developing problem-solving skills using **JavaScript, Dart, Python, and C++**.
 
