@@ -1,8 +1,4 @@
-List<int> array = [1, 2, 3];
-
-List<String> str = ["Hello", "I", "Am", "Hridoy"];
-
-List<dynamic> users = [
+List<Map<String, dynamic>> users = [
   {"id": 1, "name": "hriody"},
 ];
 
