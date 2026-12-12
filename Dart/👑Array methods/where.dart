@@ -8,6 +8,6 @@ List<Map<String, dynamic>> students = [
 ];
 
 void main() {
-  var result = students.where((s) => s["marks"] > 70);
+  var result = students.where((s) => s["marks"] > 100);
   print(result);
 }
