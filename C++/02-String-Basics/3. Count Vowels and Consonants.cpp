@@ -3,23 +3,30 @@
 #include <string>
 using namespace std;
 
-void countVowelsAndConsonants(const string& str, int& vowelCount, int& consonantCount) {
+void countVowelsAndConsonants(const string &str, int &vowelCount, int &consonantCount)
+{
     vowelCount = 0;
     consonantCount = 0;
 
-    for (char c : str) {
-        if (isalpha(c)) {
+    for (char c : str)
+    {
+        if (isalpha(c))
+        {
             char lowerC = tolower(c);
-            if (lowerC == 'a' || lowerC == 'e' || lowerC == 'i' || lowerC == 'o' || lowerC == 'u') {
+            if (lowerC == 'a' || lowerC == 'e' || lowerC == 'i' || lowerC == 'o' || lowerC == 'u')
+            {
                 vowelCount++;
-            } else {
+            }
+            else
+            {
                 consonantCount++;
             }
         }
     }
 }
 
-int main() {
+int main()
+{
     string str = "Hello World!";
     int vowelCount, consonantCount;
 
