@@ -11,3 +11,5 @@ I use these languages because they are relevant to my interests and projects:
 - **Python:** General-purpose programming and problem-solving.
 
 **My goal is not just to solve problems, but to understand the underlying concepts and apply them confidently in any programming language.**
+
+![Project Screenshot](./Practice-LeetCode/assets/a.jpeg)

@@ -13,7 +13,6 @@ void main() {
 }
 // output
 
-// Inter a number 3
 // 123
 // 456
 // 789
