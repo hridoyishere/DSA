@@ -6,21 +6,25 @@ int main()
     int n;
     cout << "Inter a number";
     cin >> n;
-    int num = 1;
     for (int i = 0; i < n; i++)
     {
-        for (int j = i + 1; j > 0; j--)
+        for (int j = 0; j < n-i; j++)
         {
-            cout << j;
+            cout << "*";
         };
         cout << endl;
     };
 };
 
-// Output
-// Inter a number5
-// 1
-// 21
-// 321
-// 4321
-// 54321
+//Output
+
+// Inter a number9
+// *********
+// ********
+// *******
+// ******
+// *****
+// ****
+// ***
+// **
+// *
